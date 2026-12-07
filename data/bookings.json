@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T15:58:15.039Z",
+  "generated": "2026-12-07T17:00:02.051Z",
   "dates": {
     "2026-11-07": {
       "viahallen": {
@@ -7,21 +7,25 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Idrott"
           }
         ],
@@ -32,21 +36,25 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "15:00",
             "end": "18:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -57,11 +65,13 @@
           {
             "start": "10:00",
             "end": "11:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -78,21 +88,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -103,26 +117,31 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -143,11 +162,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -162,6 +183,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -178,16 +200,19 @@
           {
             "start": "17:00",
             "end": "18:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -198,6 +223,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -218,11 +244,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -233,11 +261,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -248,6 +278,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -258,6 +289,7 @@
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Badminton"
           }
         ],
@@ -270,11 +302,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -285,6 +319,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -295,11 +330,13 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Gymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -310,6 +347,7 @@
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": ""
           }
         ],
@@ -322,11 +360,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "22:00",
+            "type": "normal",
             "description": "Idrott"
           }
         ],
@@ -337,6 +377,7 @@
           {
             "start": "17:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           }
         ],
@@ -357,11 +398,13 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Basketbollklubb\n\nBasket"
           }
         ],
@@ -372,16 +415,19 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -392,6 +438,7 @@
           {
             "start": "10:00",
             "end": "11:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -402,11 +449,13 @@
           {
             "start": "10:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Barnkalas"
           },
           {
             "start": "13:30",
             "end": "16:30",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -419,21 +468,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -444,31 +497,37 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "15:30",
             "end": "18:00",
+            "type": "normal",
             "description": "Barnkalas"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -479,6 +538,7 @@
           {
             "start": "12:30",
             "end": "16:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -489,6 +549,7 @@
           {
             "start": "13:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -501,11 +562,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -516,11 +579,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -531,6 +596,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -547,16 +613,19 @@
           {
             "start": "17:00",
             "end": "18:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -567,6 +636,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -581,6 +651,7 @@
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -593,11 +664,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -608,16 +681,19 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -628,6 +704,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -638,6 +715,7 @@
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Badminton"
           }
         ],
@@ -650,11 +728,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -665,6 +745,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -675,6 +756,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -685,6 +767,7 @@
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": ""
           }
         ],
@@ -697,11 +780,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "22:00",
+            "type": "normal",
             "description": "Idrott"
           }
         ],
@@ -726,16 +811,19 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -746,16 +834,19 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -766,6 +857,7 @@
           {
             "start": "10:00",
             "end": "11:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -782,21 +874,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -807,26 +903,31 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -847,11 +948,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -862,11 +965,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -877,6 +982,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -893,16 +999,19 @@
           {
             "start": "17:00",
             "end": "18:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -913,6 +1022,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -927,6 +1037,7 @@
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -939,11 +1050,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -954,11 +1067,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -969,6 +1084,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -979,6 +1095,7 @@
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Badminton"
           }
         ],
@@ -991,11 +1108,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -1006,6 +1125,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -1016,6 +1136,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -1026,6 +1147,7 @@
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": ""
           }
         ],
@@ -1038,11 +1160,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "22:00",
+            "type": "normal",
             "description": "Idrott"
           }
         ],
@@ -1067,16 +1191,19 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -1087,21 +1214,25 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "15:30",
             "end": "18:30",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -1112,11 +1243,13 @@
           {
             "start": "10:00",
             "end": "11:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "16:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -1127,11 +1260,13 @@
           {
             "start": "10:00",
             "end": "11:00",
+            "type": "normal",
             "description": "Barnkalas"
           },
           {
             "start": "13:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -1144,21 +1279,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -1169,26 +1308,31 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -1209,11 +1353,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -1224,11 +1370,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -1239,6 +1387,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -1255,16 +1404,19 @@
           {
             "start": "17:00",
             "end": "18:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -1275,6 +1427,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -1289,6 +1442,7 @@
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -1301,11 +1455,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -1316,16 +1472,19 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -1336,6 +1495,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -1352,11 +1512,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -1367,6 +1529,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -1377,11 +1540,13 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Gymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -1392,6 +1557,7 @@
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": ""
           }
         ],
@@ -1404,11 +1570,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "22:00",
+            "type": "normal",
             "description": "Idrott"
           }
         ],
@@ -1419,6 +1587,7 @@
           {
             "start": "17:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Övrig verksamhet"
           }
         ],
@@ -1439,21 +1608,25 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "15:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Arrangemang"
           }
         ],
@@ -1464,21 +1637,25 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "15:00",
             "end": "18:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -1489,11 +1666,13 @@
           {
             "start": "10:00",
             "end": "11:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:30",
             "end": "16:30",
+            "type": "normal",
             "description": "Arrangemang"
           }
         ],
@@ -1510,21 +1689,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -1535,26 +1718,31 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -1575,11 +1763,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -1590,11 +1780,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "19:00",
             "end": "19:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -1605,6 +1797,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -1621,11 +1814,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -1636,6 +1831,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -1650,6 +1846,7 @@
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -1662,11 +1859,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -1677,11 +1876,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -1692,6 +1893,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -1708,6 +1910,7 @@
           {
             "start": "17:00",
             "end": "22:00",
+            "type": "normal",
             "description": "Skolverksamhet"
           }
         ],
@@ -1718,11 +1921,13 @@
           {
             "start": "16:30",
             "end": "18:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -1733,6 +1938,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -1743,6 +1949,7 @@
           {
             "start": "17:00",
             "end": "22:00",
+            "type": "normal",
             "description": ""
           }
         ],
@@ -1755,11 +1962,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "22:00",
+            "type": "normal",
             "description": "Idrott"
           }
         ],
@@ -1770,6 +1979,7 @@
           {
             "start": "17:30",
             "end": "20:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -1780,6 +1990,7 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Gymnastik"
           }
         ],
@@ -1796,12 +2007,20 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
+          },
+          {
+            "start": "14:00",
+            "end": "18:00",
+            "type": "arrangement",
+            "description": "Nynäshamns Gymnastikförening\n\nArrangemang"
           }
         ],
         "error": ""
@@ -1811,21 +2030,25 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "15:00",
             "end": "18:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -1836,6 +2059,7 @@
           {
             "start": "13:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -1846,6 +2070,7 @@
           {
             "start": "13:00",
             "end": "16:00",
+            "type": "normal",
             "description": "Arrangemang"
           }
         ],
@@ -1858,21 +2083,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -1883,11 +2112,13 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -1908,11 +2139,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -1923,6 +2156,7 @@
           {
             "start": "17:00",
             "end": "22:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           }
         ],
@@ -1933,6 +2167,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -1949,11 +2184,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -1964,6 +2201,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -1978,6 +2216,7 @@
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -1990,11 +2229,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -2005,11 +2246,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -2020,6 +2263,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -2030,6 +2274,7 @@
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Badminton"
           }
         ],
@@ -2042,11 +2287,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2057,6 +2304,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -2067,6 +2315,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -2077,6 +2326,7 @@
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": ""
           }
         ],
@@ -2089,11 +2339,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "22:00",
+            "type": "normal",
             "description": "Idrott"
           }
         ],
@@ -2118,16 +2370,19 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -2138,21 +2393,25 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "15:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -2173,21 +2432,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -2198,11 +2461,13 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -2223,11 +2488,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2238,16 +2505,19 @@
           {
             "start": "09:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2258,6 +2528,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -2274,11 +2545,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -2289,11 +2562,13 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -2308,6 +2583,7 @@
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -2320,11 +2596,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -2335,16 +2613,19 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -2355,6 +2636,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -2371,11 +2653,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2386,6 +2670,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -2396,6 +2681,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -2406,6 +2692,7 @@
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": ""
           }
         ],
@@ -2418,6 +2705,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2442,16 +2730,19 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -2462,16 +2753,19 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2492,21 +2786,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -2517,26 +2815,31 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -2557,16 +2860,19 @@
           {
             "start": "09:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2577,11 +2883,13 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2592,6 +2900,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -2608,11 +2917,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -2623,11 +2934,13 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -2648,16 +2961,19 @@
           {
             "start": "09:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -2668,16 +2984,19 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -2688,6 +3007,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -2704,11 +3024,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2719,6 +3041,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           }
         ],
@@ -2729,6 +3052,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -2745,6 +3069,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2769,16 +3094,19 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -2789,16 +3117,19 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2819,21 +3150,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -2844,26 +3179,31 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -2884,16 +3224,19 @@
           {
             "start": "09:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2904,11 +3247,13 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -2919,6 +3264,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -2935,11 +3281,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -2950,16 +3298,19 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -2980,11 +3331,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -2995,21 +3348,25 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -3020,6 +3377,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -3036,11 +3394,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3051,16 +3411,19 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -3071,6 +3434,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -3087,6 +3451,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3097,6 +3462,7 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           }
         ],
@@ -3117,16 +3483,19 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -3137,16 +3506,19 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3167,21 +3539,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -3192,26 +3568,31 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -3226,6 +3607,7 @@
           {
             "start": "09:30",
             "end": "16:00",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -3238,11 +3620,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3253,16 +3637,19 @@
           {
             "start": "09:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Övrig verksamhet"
           },
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3273,6 +3660,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -3289,11 +3677,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -3304,11 +3694,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -3323,6 +3715,7 @@
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -3335,11 +3728,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -3350,16 +3745,19 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -3370,6 +3768,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -3386,11 +3785,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3401,11 +3802,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -3416,6 +3819,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -3432,6 +3836,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3442,6 +3847,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3462,16 +3868,19 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -3482,16 +3891,19 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3512,21 +3924,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -3537,26 +3953,31 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -3577,11 +3998,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3592,11 +4015,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3607,6 +4032,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -3623,11 +4049,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -3638,11 +4066,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -3657,6 +4087,7 @@
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -3669,11 +4100,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -3684,16 +4117,19 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -3704,6 +4140,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -3720,11 +4157,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3735,11 +4174,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -3750,6 +4191,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -3766,6 +4208,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3776,6 +4219,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3796,16 +4240,19 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -3816,21 +4263,25 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "15:00",
             "end": "17:30",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -3851,21 +4302,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -3876,26 +4331,31 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -3916,11 +4376,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3931,11 +4393,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -3946,6 +4410,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -3962,11 +4427,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -3977,11 +4444,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -3996,6 +4465,7 @@
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -4008,11 +4478,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -4023,16 +4495,19 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -4043,6 +4518,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -4059,11 +4535,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -4074,11 +4552,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -4089,6 +4569,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -4105,6 +4586,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -4115,6 +4597,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -4135,16 +4618,19 @@
           {
             "start": "09:30",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "14:00",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -4155,21 +4641,25 @@
           {
             "start": "10:00",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "12:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "12:30",
             "end": "15:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "15:00",
             "end": "18:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -4190,21 +4680,25 @@
           {
             "start": "09:30",
             "end": "11:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "11:30",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "17:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -4215,31 +4709,37 @@
           {
             "start": "10:00",
             "end": "12:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "12:00",
             "end": "13:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "13:00",
             "end": "14:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "14:00",
             "end": "15:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "15:30",
             "end": "17:30",
+            "type": "normal",
             "description": "Knatteskutt"
           },
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Innebandy"
           }
         ],
@@ -4254,6 +4754,7 @@
           {
             "start": "13:30",
             "end": "17:00",
+            "type": "normal",
             "description": "Barnkalas"
           }
         ],
@@ -4266,11 +4767,13 @@
           {
             "start": "17:00",
             "end": "18:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:30",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -4281,11 +4784,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -4296,6 +4801,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -4312,16 +4818,19 @@
           {
             "start": "17:00",
             "end": "18:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           },
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -4332,11 +4841,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -4351,6 +4862,7 @@
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Fotboll"
           }
         ],
@@ -4363,11 +4875,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:30",
+            "type": "normal",
             "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
           }
         ],
@@ -4378,16 +4892,19 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Innebandy"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -4398,6 +4915,7 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
           }
         ],
@@ -4414,11 +4932,13 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
             "end": "21:30",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -4429,11 +4949,13 @@
           {
             "start": "18:00",
             "end": "20:00",
+            "type": "normal",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
             "start": "20:00",
             "end": "21:00",
+            "type": "normal",
             "description": "Fys.träning"
           }
         ],
@@ -4444,6 +4966,7 @@
           {
             "start": "18:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
@@ -4460,6 +4983,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
@@ -4470,6 +4994,7 @@
           {
             "start": "17:00",
             "end": "19:00",
+            "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
