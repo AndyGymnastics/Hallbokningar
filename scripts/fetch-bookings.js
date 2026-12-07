@@ -122,10 +122,17 @@ async function getBookingsForDay(resourceKey, dateString, cookieHeader) {
   try {
     const data   = await fetchResourceDay(resource.id, dateString, cookieHeader);
     const events = (data.events || [])
-      .filter(e => e.type === 'normal' && e.status === 'booked' && e.start?.startsWith(dateString))
+      .filter(e => 
+        e.start?.startsWith(dateString) &&
+        e.type !== 'holiday' && 
+        e.type !== 'closed' &&
+        e.status !== 'free' &&
+        e.status !== 'cancelled'
+      )
       .map(e => ({
         start:       e.start.substring(11, 16),
         end:         e.end.substring(11, 16),
+        type:        e.type || 'unknown',
         description: cleanDescription(e.description)
       }))
       .sort((a, b) => a.start.localeCompare(b.start));
