@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T04:01:06.662Z",
+  "generated": "2026-12-07T15:58:15.039Z",
   "dates": {
     "2026-11-07": {
       "viahallen": {
@@ -1698,13 +1698,7 @@
         "error": ""
       },
       "kyrkis": {
-        "events": [
-          {
-            "start": "19:00",
-            "end": "20:00",
-            "description": "Badminton"
-          }
-        ],
+        "events": [],
         "error": ""
       }
     },
@@ -1747,8 +1741,8 @@
       "kyrkis": {
         "events": [
           {
-            "start": "19:00",
-            "end": "20:00",
+            "start": "17:00",
+            "end": "22:00",
             "description": ""
           }
         ],
@@ -1808,11 +1802,6 @@
             "start": "12:00",
             "end": "14:00",
             "description": "Nynäshamns IF Fotboll\n\nFotboll"
-          },
-          {
-            "start": "18:00",
-            "end": "21:30",
-            "description": "Nynäshamns Gymnastikförening\n\nArrangemang"
           }
         ],
         "error": ""
@@ -1844,11 +1833,6 @@
       },
       "tallbacka": {
         "events": [
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
           {
             "start": "13:00",
             "end": "17:00",
@@ -1900,21 +1884,6 @@
             "start": "10:00",
             "end": "12:00",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
-          },
-          {
-            "start": "12:00",
-            "end": "13:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "13:00",
-            "end": "14:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "14:00",
-            "end": "15:30",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
@@ -2190,13 +2159,7 @@
         "error": ""
       },
       "tallbacka": {
-        "events": [
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "kyrkis": {
@@ -2236,21 +2199,6 @@
             "start": "10:00",
             "end": "12:00",
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
-          },
-          {
-            "start": "12:00",
-            "end": "13:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "13:00",
-            "end": "14:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "14:00",
-            "end": "15:30",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "18:00",
@@ -2530,13 +2478,7 @@
         "error": ""
       },
       "tallbacka": {
-        "events": [
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "kyrkis": {
@@ -2863,13 +2805,7 @@
         "error": ""
       },
       "tallbacka": {
-        "events": [
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "kyrkis": {
@@ -3217,13 +3153,7 @@
         "error": ""
       },
       "tallbacka": {
-        "events": [
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "kyrkis": {
@@ -3568,13 +3498,7 @@
         "error": ""
       },
       "tallbacka": {
-        "events": [
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "kyrkis": {
@@ -3913,13 +3837,7 @@
         "error": ""
       },
       "tallbacka": {
-        "events": [
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "kyrkis": {
@@ -4258,13 +4176,7 @@
         "error": ""
       },
       "tallbacka": {
-        "events": [
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "kyrkis": {
