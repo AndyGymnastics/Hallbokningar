@@ -1,100 +1,6 @@
 {
-  "generated": "2026-12-15T11:11:55.191Z",
+  "generated": "2026-12-16T05:08:58.825Z",
   "dates": {
-    "2026-11-15": {
-      "viahallen": {
-        "events": [
-          {
-            "start": "09:30",
-            "end": "11:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "11:30",
-            "end": "14:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "14:00",
-            "end": "17:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "18:00",
-            "end": "20:00",
-            "type": "normal",
-            "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
-          }
-        ],
-        "error": ""
-      },
-      "svanis": {
-        "events": [
-          {
-            "start": "10:00",
-            "end": "12:00",
-            "type": "normal",
-            "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
-          },
-          {
-            "start": "12:00",
-            "end": "13:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "13:00",
-            "end": "14:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "14:00",
-            "end": "15:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "15:30",
-            "end": "18:00",
-            "type": "normal",
-            "description": "Barnkalas"
-          },
-          {
-            "start": "18:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Innebandy"
-          }
-        ],
-        "error": ""
-      },
-      "tallbacka": {
-        "events": [
-          {
-            "start": "12:30",
-            "end": "16:00",
-            "type": "normal",
-            "description": "Barnkalas"
-          }
-        ],
-        "error": ""
-      },
-      "kyrkis": {
-        "events": [
-          {
-            "start": "13:00",
-            "end": "15:00",
-            "type": "normal",
-            "description": "Barnkalas"
-          }
-        ],
-        "error": ""
-      }
-    },
     "2026-11-16": {
       "viahallen": {
         "events": [
@@ -4993,6 +4899,86 @@
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
+        "error": ""
+      },
+      "kyrkis": {
+        "events": [],
+        "error": ""
+      }
+    },
+    "2027-02-14": {
+      "viahallen": {
+        "events": [
+          {
+            "start": "09:30",
+            "end": "11:30",
+            "type": "normal",
+            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
+          },
+          {
+            "start": "11:30",
+            "end": "14:00",
+            "type": "normal",
+            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
+          },
+          {
+            "start": "14:00",
+            "end": "17:00",
+            "type": "normal",
+            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
+          },
+          {
+            "start": "18:00",
+            "end": "20:00",
+            "type": "normal",
+            "description": "Ösmo Nynäs Friidrottsklubb\n\nFriidrott"
+          }
+        ],
+        "error": ""
+      },
+      "svanis": {
+        "events": [
+          {
+            "start": "10:00",
+            "end": "12:00",
+            "type": "normal",
+            "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
+          },
+          {
+            "start": "12:00",
+            "end": "13:00",
+            "type": "normal",
+            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
+          },
+          {
+            "start": "13:00",
+            "end": "14:00",
+            "type": "normal",
+            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
+          },
+          {
+            "start": "14:00",
+            "end": "15:30",
+            "type": "normal",
+            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
+          },
+          {
+            "start": "15:30",
+            "end": "17:30",
+            "type": "normal",
+            "description": "Knatteskutt"
+          },
+          {
+            "start": "18:00",
+            "end": "19:00",
+            "type": "normal",
+            "description": "Innebandy"
+          }
+        ],
+        "error": ""
+      },
+      "tallbacka": {
+        "events": [],
         "error": ""
       },
       "kyrkis": {
