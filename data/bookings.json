@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T16:48:09.935Z",
+  "generated": "2026-12-17T20:57:58.146Z",
   "dates": {
     "2026-11-17": {
       "viahallen": {
@@ -1718,12 +1718,6 @@
       "viahallen": {
         "events": [
           {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "19:00",
             "end": "22:00",
             "type": "normal",
@@ -1749,12 +1743,6 @@
       "viahallen": {
         "events": [
           {
-            "start": "09:30",
-            "end": "12:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "14:00",
             "end": "15:00",
             "type": "normal",
@@ -1765,24 +1753,6 @@
       },
       "svanis": {
         "events": [
-          {
-            "start": "10:00",
-            "end": "11:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "11:30",
-            "end": "12:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "12:30",
-            "end": "15:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
           {
             "start": "15:00",
             "end": "17:00",
@@ -1804,24 +1774,6 @@
     "2026-12-20": {
       "viahallen": {
         "events": [
-          {
-            "start": "09:30",
-            "end": "11:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "11:30",
-            "end": "14:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "14:00",
-            "end": "17:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
           {
             "start": "18:00",
             "end": "20:00",
@@ -1888,12 +1840,6 @@
             "end": "15:00",
             "type": "normal",
             "description": "Övrig verksamhet"
-          },
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
         "error": ""
@@ -1985,12 +1931,6 @@
             "description": "Övrig verksamhet"
           },
           {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "19:00",
             "end": "20:00",
             "type": "normal",
@@ -2062,14 +2002,7 @@
     },
     "2026-12-25": {
       "viahallen": {
-        "events": [
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "svanis": {
@@ -2089,12 +2022,6 @@
       "viahallen": {
         "events": [
           {
-            "start": "09:30",
-            "end": "12:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "14:00",
             "end": "15:00",
             "type": "normal",
@@ -2104,26 +2031,7 @@
         "error": ""
       },
       "svanis": {
-        "events": [
-          {
-            "start": "10:00",
-            "end": "11:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "11:30",
-            "end": "12:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "12:30",
-            "end": "15:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "tallbacka": {
@@ -2174,24 +2082,6 @@
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
-            "start": "12:00",
-            "end": "13:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "13:00",
-            "end": "14:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "14:00",
-            "end": "15:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "18:00",
             "end": "19:00",
             "type": "normal",
@@ -2240,12 +2130,6 @@
             "end": "15:00",
             "type": "normal",
             "description": "Övrig verksamhet"
-          },
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
         "error": ""
@@ -2343,12 +2227,6 @@
             "description": "Övrig verksamhet"
           },
           {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "19:00",
             "end": "20:00",
             "type": "normal",
@@ -2413,14 +2291,7 @@
     },
     "2027-01-01": {
       "viahallen": {
-        "events": [
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "svanis": {
@@ -2440,12 +2311,6 @@
       "viahallen": {
         "events": [
           {
-            "start": "09:30",
-            "end": "12:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "12:00",
             "end": "14:00",
             "type": "normal",
@@ -2461,26 +2326,7 @@
         "error": ""
       },
       "svanis": {
-        "events": [
-          {
-            "start": "10:00",
-            "end": "11:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "11:30",
-            "end": "12:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "12:30",
-            "end": "15:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "tallbacka": {
@@ -2531,24 +2377,6 @@
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
-            "start": "12:00",
-            "end": "13:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "13:00",
-            "end": "14:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "14:00",
-            "end": "15:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "18:00",
             "end": "19:00",
             "type": "normal",
@@ -2597,12 +2425,6 @@
             "end": "15:00",
             "type": "normal",
             "description": "Övrig verksamhet"
-          },
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
         "error": ""
@@ -2707,12 +2529,6 @@
             "description": "Övrig verksamhet"
           },
           {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "19:00",
             "end": "20:00",
             "type": "normal",
@@ -2802,14 +2618,7 @@
     },
     "2027-01-08": {
       "viahallen": {
-        "events": [
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "svanis": {
@@ -2836,12 +2645,6 @@
       "viahallen": {
         "events": [
           {
-            "start": "09:30",
-            "end": "12:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "12:00",
             "end": "14:00",
             "type": "normal",
@@ -2858,24 +2661,6 @@
       },
       "svanis": {
         "events": [
-          {
-            "start": "10:00",
-            "end": "11:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "11:30",
-            "end": "12:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "12:30",
-            "end": "15:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
           {
             "start": "15:00",
             "end": "17:00",
@@ -2933,24 +2718,6 @@
             "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
           },
           {
-            "start": "12:00",
-            "end": "13:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "13:00",
-            "end": "14:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "14:00",
-            "end": "15:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "18:00",
             "end": "19:00",
             "type": "normal",
@@ -3000,12 +2767,6 @@
             "end": "15:00",
             "type": "normal",
             "description": "Övrig verksamhet"
-          },
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           },
           {
             "start": "19:00",
@@ -3104,12 +2865,6 @@
       "svanis": {
         "events": [
           {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "19:00",
             "end": "20:00",
             "type": "normal",
@@ -3193,14 +2948,7 @@
     },
     "2027-01-15": {
       "viahallen": {
-        "events": [
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "svanis": {
