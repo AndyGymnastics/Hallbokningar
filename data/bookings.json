@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T05:45:19.361Z",
+  "generated": "2026-12-18T12:04:07.326Z",
   "dates": {
     "2026-11-18": {
       "viahallen": {
@@ -2716,12 +2716,6 @@
             "end": "15:00",
             "type": "normal",
             "description": "Övrig verksamhet"
-          },
-          {
-            "start": "19:00",
-            "end": "20:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
         ],
         "error": ""
@@ -3085,7 +3079,7 @@
           },
           {
             "start": "19:00",
-            "end": "20:00",
+            "end": "19:30",
             "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
@@ -3463,7 +3457,7 @@
           },
           {
             "start": "19:00",
-            "end": "20:00",
+            "end": "19:30",
             "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
@@ -3860,7 +3854,7 @@
           },
           {
             "start": "19:00",
-            "end": "20:00",
+            "end": "19:30",
             "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
@@ -4257,7 +4251,7 @@
           },
           {
             "start": "19:00",
-            "end": "20:00",
+            "end": "19:30",
             "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
@@ -4660,7 +4654,7 @@
           },
           {
             "start": "19:00",
-            "end": "20:00",
+            "end": "19:30",
             "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
           }
