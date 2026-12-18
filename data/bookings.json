@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T17:48:21.652Z",
+  "generated": "2026-12-18T21:38:53.649Z",
   "dates": {
     "2026-11-18": {
       "viahallen": {
@@ -1760,20 +1760,7 @@
     },
     "2026-12-21": {
       "viahallen": {
-        "events": [
-          {
-            "start": "17:00",
-            "end": "18:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "18:30",
-            "end": "21:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "svanis": {
@@ -1857,12 +1844,6 @@
       "viahallen": {
         "events": [
           {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
             "start": "19:00",
             "end": "20:30",
             "type": "normal",
@@ -1906,20 +1887,7 @@
     },
     "2026-12-24": {
       "viahallen": {
-        "events": [
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "19:00",
-            "end": "21:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "svanis": {
@@ -2202,20 +2170,7 @@
     },
     "2026-12-31": {
       "viahallen": {
-        "events": [
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "19:00",
-            "end": "21:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
+        "events": [],
         "error": ""
       },
       "svanis": {
