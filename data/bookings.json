@@ -1,58 +1,6 @@
 {
-  "generated": "2026-12-19T20:28:24.816Z",
+  "generated": "2026-12-19T23:22:56.832Z",
   "dates": {
-    "2026-11-19": {
-      "viahallen": {
-        "events": [
-          {
-            "start": "17:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          },
-          {
-            "start": "19:00",
-            "end": "21:30",
-            "type": "normal",
-            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
-          }
-        ],
-        "error": ""
-      },
-      "svanis": {
-        "events": [
-          {
-            "start": "18:00",
-            "end": "20:00",
-            "type": "normal",
-            "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
-          }
-        ],
-        "error": ""
-      },
-      "tallbacka": {
-        "events": [
-          {
-            "start": "18:00",
-            "end": "19:00",
-            "type": "normal",
-            "description": "Nynäshamns IF Fotboll\n\nFotboll"
-          }
-        ],
-        "error": ""
-      },
-      "kyrkis": {
-        "events": [
-          {
-            "start": "19:00",
-            "end": "20:00",
-            "type": "normal",
-            "description": ""
-          }
-        ],
-        "error": ""
-      }
-    },
     "2026-11-20": {
       "viahallen": {
         "events": [
@@ -4679,6 +4627,63 @@
             "end": "20:00",
             "type": "normal",
             "description": "Ösmo Taekwondo Klubb\n\nTae Kwon Do"
+          }
+        ],
+        "error": ""
+      },
+      "kyrkis": {
+        "events": [],
+        "error": ""
+      }
+    },
+    "2027-02-18": {
+      "viahallen": {
+        "events": [
+          {
+            "start": "17:00",
+            "end": "19:00",
+            "type": "normal",
+            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
+          },
+          {
+            "start": "19:00",
+            "end": "21:30",
+            "type": "normal",
+            "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
+          }
+        ],
+        "error": ""
+      },
+      "svanis": {
+        "events": [
+          {
+            "start": "18:00",
+            "end": "20:00",
+            "type": "normal",
+            "description": "Nynäshamns Bågskytteklubb\n\nBågskytte"
+          },
+          {
+            "start": "20:00",
+            "end": "21:00",
+            "type": "normal",
+            "description": "Fys.träning"
+          }
+        ],
+        "error": ""
+      },
+      "tallbacka": {
+        "events": [
+          {
+            "start": "10:00",
+            "end": "11:30",
+            "type": "normal",
+            "description": ""
+          },
+          {
+            "start": "18:00",
+            "end": "19:00",
+            "type": "normal",
+            "description": "Nynäshamns IF Fotboll\n\nFotboll"
           }
         ],
         "error": ""
