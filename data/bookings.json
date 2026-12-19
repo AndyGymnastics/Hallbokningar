@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T06:45:37.536Z",
+  "generated": "2026-12-19T12:57:38.336Z",
   "dates": {
     "2026-11-19": {
       "viahallen": {
@@ -2848,6 +2848,12 @@
             "end": "15:00",
             "type": "normal",
             "description": "Nynäshamns Gymnastikförening\n\nGymnastik"
+          },
+          {
+            "start": "15:00",
+            "end": "17:00",
+            "type": "normal",
+            "description": "Barnkalas"
           }
         ],
         "error": ""
