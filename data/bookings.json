@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T16:38:22.722Z",
+  "generated": "2026-12-31T22:28:49.043Z",
   "dates": {
     "2026-12-01": {
       "viahallen": {
@@ -1807,15 +1807,8 @@
         "error": ""
       },
       "svanis": {
-        "events": [
-          {
-            "start": "15:00",
-            "end": "17:00",
-            "type": "normal",
-            "description": "Barnkalas"
-          }
-        ],
-        "error": ""
+        "events": [],
+        "error": "Kunde inte läsa bokningar för Svanis."
       },
       "tallbacka": {
         "events": [],
